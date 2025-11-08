@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@gamepayafrica.com",
+      "phone": "+2290197191721",
+      "passwordHash": "",
+      "balance": 100000
+    }
+  ],
+  "payments": [],
+  "withdrawals": [],
+  "messages": [],
+  "products": []
+}
